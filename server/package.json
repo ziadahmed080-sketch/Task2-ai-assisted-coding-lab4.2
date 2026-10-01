@@ -3,8 +3,8 @@
   "type": "module",
   "version": "0.1.0",
   "scripts": {
-    "dev": "nodemon src/index.js",
-    "start": "node src/index.js",
+    "dev": "node init && nodemon src/index.js",
+    "start": "node init && node src/index.js",
     "test": "NODE_OPTIONS=--experimental-vm-modules jest --runInBand",
     "grade": "NODE_OPTIONS=--experimental-vm-modules jest --runInBand --verbose"
   },
